@@ -1,0 +1,9 @@
+# Node / Mongo scripts temporales
+node_modules/
+.env
+*.log
+*.zip
+*.tar
+*.gz
+__pycache__/
+venv/

@@ -1,0 +1,249 @@
+{
+  "partidos": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "torneo.id": 1
+      },
+      "name": "torneo.id_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "torneo.juego": 1
+      },
+      "name": "torneo.juego_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "fecha": -1
+      },
+      "name": "fecha_-1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "resultado.estado": 1
+      },
+      "name": "resultado.estado_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "equipoA.id": 1
+      },
+      "name": "equipoA.id_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "equipoB.id": 1
+      },
+      "name": "equipoB.id_1"
+    }
+  ],
+  "torneos": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "nombreTorneo": 1
+      },
+      "name": "nombreTorneo_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "juego.id": 1
+      },
+      "name": "juego.id_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "estado": 1
+      },
+      "name": "estado_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "fechas.torneoInicio": 1
+      },
+      "name": "fechas.torneoInicio_1"
+    }
+  ],
+  "jugadores": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "nick": 1
+      },
+      "name": "nick_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "pais": 1
+      },
+      "name": "pais_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "equipoActual.nombre": 1
+      },
+      "name": "equipoActual.nombre_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "estadisticasPorJuego.winrate": -1
+      },
+      "name": "estadisticasPorJuego.winrate_-1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "pais": 1,
+        "estadisticasPorJuego.winrate": 1
+      },
+      "name": "pais_1_estadisticasPorJuego.winrate_1"
+    }
+  ],
+  "destacados": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "tipo": 1
+      },
+      "name": "tipo_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "prioridad": -1
+      },
+      "name": "prioridad_-1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "activo": 1
+      },
+      "name": "activo_1"
+    }
+  ],
+  "juegos": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "nombreJuego": 1
+      },
+      "name": "nombreJuego_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "activo": 1
+      },
+      "name": "activo_1"
+    }
+  ],
+  "usuarios": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "email": 1
+      },
+      "name": "email_1",
+      "unique": true
+    },
+    {
+      "v": 2,
+      "key": {
+        "nombreUsuario": 1
+      },
+      "name": "nombreUsuario_1"
+    }
+  ],
+  "equipos": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "nombreEquipo": 1
+      },
+      "name": "nombreEquipo_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "tag": 1
+      },
+      "name": "tag_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "juego.id": 1
+      },
+      "name": "juego.id_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "estadisticas.winrate": -1
+      },
+      "name": "estadisticas.winrate_-1"
+    }
+  ]
+}

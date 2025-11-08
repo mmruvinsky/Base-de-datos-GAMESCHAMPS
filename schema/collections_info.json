@@ -1,0 +1,149 @@
+[
+  {
+    "name": "partidos",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "TGZworsCR5WcUsMXBeIWyw==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  },
+  {
+    "name": "torneos",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "jtw2Jqr6QMiw1w+620/4sA==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  },
+  {
+    "name": "jugadores",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "m4iHDaLgTHSv8BE1xbYk3A==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  },
+  {
+    "name": "destacados",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "2FIdyjtfQ+KaUkQBEBtXKQ==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  },
+  {
+    "name": "juegos",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "2RjCxKzZTuydUKD+3KL96g==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  },
+  {
+    "name": "usuarios",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "5A3hIf3/SHGMQRU6tcf/EQ==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  },
+  {
+    "name": "equipos",
+    "type": "collection",
+    "options": {},
+    "info": {
+      "readOnly": false,
+      "uuid": {
+        "$binary": {
+          "base64": "5jxAtV/bT4eSlxxbfSUNUA==",
+          "subType": "04"
+        }
+      }
+    },
+    "idIndex": {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  }
+]
